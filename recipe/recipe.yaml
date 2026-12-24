@@ -12,7 +12,7 @@ source:
   sha256: 2bc02fb8c6312d519ebf1f4331067427c0921d3f77b8bcaf05189a2e8b8382c0
 
 build:
-  number: 0
+  number: 1
   # Wraps the ioctls of linux/spi/spidev.h
   skip: not linux
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
